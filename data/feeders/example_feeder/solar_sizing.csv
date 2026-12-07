@@ -1,0 +1,11 @@
+resstock_id,building_type,roof_area_ft2,gcr,solar_max_kw,solar_nz_kw,solar_kw
+47590,Mobile Home,1698.0,0.98,31.3838,4.443,4.443
+421360,Single-Family Detached,3310.0,0.98,61.1781,3.7791,3.7791
+358994,50 or more Unit,284.5,0.98,5.2584,2.2584,2.2584
+243021,Single-Family Detached,1698.0,0.98,31.3838,6.8928,6.8928
+239633,Single-Family Detached,3310.0,0.98,61.1781,4.787,4.787
+464989,20 to 49 Unit,161.0,0.98,2.9757,1.7894,1.7894
+44294,2 Unit,569.0,0.98,10.5167,2.0908,2.0908
+381815,Single-Family Detached,1655.0,0.98,30.589,8.4852,8.4852
+107263,10 to 19 Unit,284.67,0.98,5.2614,1.1897,1.1897
+49253,Single-Family Attached,603.5,0.98,11.1544,4.9902,4.9902

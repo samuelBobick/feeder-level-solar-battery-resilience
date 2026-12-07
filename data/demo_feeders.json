@@ -1,0 +1,11 @@
+{
+  "example_feeder": {
+    "_comment": "Illustrative demo feeder located in Alameda County, California. n_homes = residential customer count; feeder_total_customers = total customers on the feeder (the Bernoulli denominator for customers_affected in outages.csv, and equal to n_homes on this all-residential demo feeder); county_fips = county whose ResStock buildings the housing stock is sampled from; puma = ResStock GISJOIN PUMA containing the feeder centroid (sampling pool fallback); lat/lon = feeder centroid (PVWatts location).",
+    "county_fips": "06001",
+    "n_homes": 10,
+    "feeder_total_customers": 10,
+    "lat": 37.802924,
+    "lon": -122.273612,
+    "puma": "G06000102"
+  }
+}
